@@ -1,0 +1,40 @@
+{
+    "prepared_by": "Y.AMARNATH REDDY",
+    "students": [
+        {
+            "name": "John",
+            "marks": [
+                85,
+                90,
+                80
+            ],
+            "total": 255,
+            "grade": "B"
+        },
+        {
+            "name": "Abhi",
+            "marks": [
+                72,
+                68,
+                75
+            ],
+            "total": 215,
+            "grade": "C"
+        },
+        {
+            "name": "Amar",
+            "marks": [
+                60,
+                55,
+                70
+            ],
+            "total": 185,
+            "grade": "D"
+        }
+    ],
+    "supplementary_data": {
+        "college": "Sample College",
+        "session": "Sem Exam",
+        "notes": "Supplementary data for the sem exam"
+    }
+}
